@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="A new Flutter project.">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="food">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/assets/images/app_icon.png"/>
+
+  <title>food</title>
+  <link rel="manifest" href="manifest.json">
+
+</head>
+
+<body>
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script>
+  function openRazorpayCheckout(amount) {
+    var options = {
+      "key": "rzp_test_QP4YAHIWFxQErA",
+      "amount": amount * 100,  // amount in paise
+      "currency": "INR",
+      "name": "Thala Foods",
+      "description": "Order Payment",
+      "handler": function (response) {
+        alert("Payment Success: " + response.razorpay_payment_id);
+      },
+      "prefill": {
+        "email": "thala@example.com",
+        "contact": "917401776980"
+      },
+      "theme": {
+        "color": "#F37254"
+      }
+    };
+    var rzp1 = new Razorpay(options);
+    rzp1.open();
+  }
+</script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

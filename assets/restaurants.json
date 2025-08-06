@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Domino's Pizza",
+    "address": "Velachery, Chennai",
+    "distance": "4 min - 1.5 km",
+    "rating": 4.2,
+    "image": "assets/images/restaurant.jpg"
+  },
+  {
+    "name": "Burger King",
+    "address": "T. Nagar, Chennai",
+    "distance": "5 min - 2.0 km",
+    "rating": 4.1,
+    "image": "assets/images/restaurant.jpg"
+  },
+  {
+    "name": "McDonald's",
+    "address": "Phoenix MarketCity, Chennai",
+    "distance": "6 min - 2.8 km",
+    "rating": 4.3,
+    "image": "assets/images/restaurant.jpg"
+  },
+  {
+    "name": "Pizza Hut",
+    "address": "Anna Nagar, Chennai",
+    "distance": "7 min - 3.0 km",
+    "rating": 4.0,
+    "image": "assets/images/restaurant.jpg"
+  },
+  {
+    "name": "Coca-Cola Refresh Cafe",
+    "address": "Marina Beach, Chennai",
+    "distance": "10 min - 4.5 km",
+    "rating": 4.5,
+    "image": "assets/images/restaurant.jpg"
+  }
+]

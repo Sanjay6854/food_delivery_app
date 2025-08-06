@@ -1,0 +1,82 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Burgers",
+      "images": "assets/images/burger.png",
+      "description": "Juicy grilled burgers with fresh ingredients"
+    },
+    {
+      "id": 2,
+      "name": "Pizzas",
+      "images": "assets/images/pizza.jpg",
+      "description": "Cheesy pizzas with a variety of toppings"
+    },
+    {
+      "id": 3,
+      "name": "Drinks",
+      "images": "assets/images/drinks.jpg",
+      "description": "Refreshing beverages to complement your meal"
+    }
+  ],
+  "foods": [
+    {
+      "id": 101,
+      "categoryId": 1,
+      "name": "Classic Beef Burger",
+      "description": "Grilled beef patty with lettuce, tomato, and cheese",
+      "price": 5.99,
+      "image": "assets/images/beef-burger.jpg"
+    },
+    {
+      "id": 102,
+      "categoryId": 1,
+      "name": "Veggie Burger",
+      "description": "Plant-based patty with fresh veggies and sauce",
+      "price": 4.99,
+      "image": "assets/images/veggie-burger.jpg"
+    },
+    {
+      "id": 201,
+      "categoryId": 2,
+      "name": "Margherita Pizza",
+      "description": "Classic pizza with mozzarella and tomato",
+      "price": 7.99,
+      "image": "assets/images/Margherita-pizza.jpg"
+    },
+    {
+      "id": 202,
+      "categoryId": 2,
+      "name": "Pepperoni Pizza",
+      "description": "Pizza topped with pepperoni and cheese",
+      "price": 8.99,
+      "image": "assets/images/pepperoni-pizza.jpg"
+    },
+    {
+      "id": 301,
+      "categoryId": 3,
+      "name": "Coca-Cola",
+      "description": "Chilled soft drink",
+      "price": 1.99,
+      "image": "assets/images/coco-cola.jpg"
+    }
+  ],
+  "menu": [
+    {
+      "id": 1,
+      "name": "Lunch Combo",
+      "items": [101, 301],
+      "price": 6.99,
+      "description": "Burger with a drink combo",
+      "images": "assets/images/burgerwithdrink.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Pizza Feast",
+      "items": [201, 301],
+      "price": 9.49,
+      "description": "Margherita pizza with a drink combo",
+      "images": "assets/images/pizzawithdrink.jpg"
+    }
+  ]
+}

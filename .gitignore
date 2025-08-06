@@ -1,0 +1,50 @@
+# Dart & Flutter related
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+generated_plugin_registrant.dart
+
+# Flutter doc/api
+doc/api/
+
+# iOS / macOS
+ios/Flutter/.last_build_id
+ios/Pods/
+ios/Runner.xcworkspace
+macos/Pods/
+macos/Runner.xcworkspace
+macos/Flutter/GeneratedPluginRegistrant.swift
+
+# Android
+android/.gradle/
+android/.idea/
+android/local.properties
+android/app/debug
+android/app/profile
+android/app/release
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+
+# Misc
+*.log
+*.tmp
+*.lock
+*.DS_Store
+*.class
+*.pyc
+*.swp
+
+# Obfuscation / Symbolication
+app.*.map.json
+app.*.symbols
